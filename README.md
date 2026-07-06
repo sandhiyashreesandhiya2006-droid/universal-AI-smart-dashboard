@@ -28,3 +28,8 @@ Universal AI Dashboard is an AI-powered analytics platform that automatically an
 Portfolio: https://sandhiya-data-portfolio.my.canva.site/
 
 GitHub: https://github.com/sandhiyashreesandhiya2006-droid
+
+## 🌐 Live Demo
+
+🔗 https://universal-ai-dashboard-sandhiya-shree.streamlit.app/
+
